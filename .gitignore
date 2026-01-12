@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.zip
+*.log
+*.txt
+*.csv
+*.pt
+*.h5
+.env
+rubik_tb/
